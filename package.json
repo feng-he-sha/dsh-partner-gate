@@ -1,0 +1,44 @@
+{
+  "name": "@local/dsh-partner-gate",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "开工前搭档：每个任务先由搭档理解、给判断和更优方案，用户拍板后才交给主代理执行。",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/host.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "DESIGN.md",
+    "VERIFICATION.md"
+  ],
+  "engines": {
+    "node": ">=22.0.0",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

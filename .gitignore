@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+logs/
+
+# Runtime state (never commit)
+state.json
+.dsh/
+
+# Local implementation-time fixtures
+test-harness/
+
+# OS junk
+.DS_Store
+Thumbs.db

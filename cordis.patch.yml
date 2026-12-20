@@ -1,0 +1,3 @@
+- insert:
+    - id: partner-gate
+      name: '@local/dsh-partner-gate'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Pre-work partner",
+    "description": "Before a task reaches the executor, a partner understands what you want, checks read-only sources, gives a direct judgement or a better approach, and starts only after you confirm. Every task-like message passes through the partner first; until you confirm, only read-only tools are allowed, so nothing can be edited, executed, or produced. The confirmation card offers \"按这个方案开工\", \"再聊聊\", and \"先不做\"; when the partner supplies an original approach it also offers \"按我原来的做法\". You can always add free-form feedback. Card labels and the partner's own wording are Chinese in this release; the status strip and metadata are localized. New tasks and not-yet-confirmed sessions go through the partner first; a quick question may be answered by the partner directly without confirmation. The plugin does no telemetry or extra reporting of its own. It uses the configured DSH model and may use web tools when needed; queries go to the corresponding provider. Type /partner off to pause and /partner on to resume. Disable the plugin in the Plugin Manager to restore native DSH behaviour."
+  }
+}
